@@ -1,0 +1,23 @@
+[package]
+name = "hath-rs"
+version = "1.6.6-rs.1"
+edition = "2021"
+description = "Lightweight Rust reimplementation of the Hentai@Home client (GPLv3)"
+license = "GPL-3.0"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros", "signal", "fs"] }
+openssl = "0.10"
+tokio-openssl = "0.6"
+ureq = { version = "2", features = ["socks-proxy"] }
+sha1 = "0.10"
+
+
+serde_json = "1"
+libc = "0.2"
+httpdate = "1"
+
+[profile.release]
+opt-level = 2
+lto = "thin"
+strip = true

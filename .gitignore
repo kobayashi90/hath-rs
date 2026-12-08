@@ -1,0 +1,9 @@
+target/
+testrun/data/
+testrun/log/
+testrun/cache/
+testrun/tmp/
+testrun/download/
+testrun/console.log
+testrun/*.pid
+testrun/pid
